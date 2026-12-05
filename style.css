@@ -933,10 +933,9 @@ body {
 .loan-solutions--cinematic {
     position: relative;
     padding: var(--spacing-xl) 0;
-    background: linear-gradient(
+    background:
         radial-gradient(ellipse 55% 60% at 24% 50%, rgba(212, 165, 116, 0.07) 0%, rgba(212, 165, 116, 0) 70%),
-        linear-gradient(155deg, #0C1730 0%, #0F1B3C 45%, #0A1226 100%)
-    );
+        linear-gradient(155deg, #0C1730 0%, #0F1B3C 45%, #0A1226 100%);
     overflow: hidden;
 }
 
