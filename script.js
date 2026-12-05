@@ -57,89 +57,98 @@ const CONFIG = {
     // flattened into user-friendly nav labels. No products added or removed.
     // Descriptions are generic, factual category definitions only — no rates,
     // eligibility, approval timelines, or guarantees are stated.
-    loanSolutions: [
-        {
-            key: "home",
-            navLabel: "Home Loans",
-            productName: "Home Loans",
-            description: "Explore this solution with S V Financial Services.",
-            icon: "home",
-            href: "home-loans.html"
-        },
-        {
-            key: "business",
-            navLabel: "Business Loans",
-            productName: "Business Loans",
-            description: "Explore this solution with S V Financial Services.",
-            icon: "business",
-            href: "business-loans.html"
-        },
-        {
-            key: "personal",
-            navLabel: "Personal Loans",
-            productName: "Personal Loans",
-            description: "Explore this solution with S V Financial Services.",
-            icon: "personal",
-            href: "personal-loans.html"
-        },
-        {
-            key: "professional",
-            navLabel: "Professional Loans",
-            productName: "Professional Loans",
-            description: "Explore this solution with S V Financial Services.",
-            icon: "professional",
-            href: "professional-loans.html"
-        },
-        {
-            key: "mortgage",
-            navLabel: "Mortgage Loans",
-            productName: "Mortgage Loans",
-            description: "Explore this solution with S V Financial Services.",
-            icon: "mortgage",
-            href: "mortgage-loans.html"
-        },
-        {
-            key: "vehicle",
-            navLabel: "Car Loans",
-            productName: "Car Loans",
-            description: "Explore this solution with S V Financial Services.",
-            icon: "vehicle",
-            href: "car-loans.html"
-        },
-        {
-            key: "commercial-vehicle",
-            navLabel: "Commercial Vehicle Loans",
-            productName: "Commercial Vehicle Loans",
-            description: "Explore this solution with S V Financial Services.",
-            icon: "truck",
-            href: "commercial-vehicle-loans.html"
-        },
-        {
-            key: "cc-bg",
-            navLabel: "CC & BG's",
-            productName: "CC & BG's",
-            description: "Explore this solution with S V Financial Services.",
-            icon: "shield",
-            href: "cc-bg-loans.html"
-        },
-        {
-            key: "education",
-            navLabel: "Education Loans",
-            productName: "Education Loans",
-            description: "Explore this solution with S V Financial Services.",
-            icon: "education",
-            href: "education-loans.html"
-        },
-        {
-            key: "equipment",
-            navLabel: "Equipment Loans",
-            productName: "Equipment Loans",
-            description: "Explore this solution with S V Financial Services.",
-            icon: "equipment",
-            href: "equipment-loans.html"
-        }
-    ],
-
+ loanSolutions: [
+    {
+    key: "home",
+    navLabel: "Home Loans",
+    productName: "Home Loans",
+    imageAlt: "Family looking at a modern residential property, illustrating home loan and homeownership aspirations.",
+    description: "Bring your dream home within reach. Explore personalized home loan solutions in Hyderabad for property purchases, construction and renovation, with expert guidance throughout your homeownership journey.",
+    icon: "home",
+    href: "/home-loans"
+},
+    {
+        key: "business",
+        navLabel: "Business Loans",
+        productName: "Business Loans",
+       imageAlt: "Entrepreneur overlooking a city skyline from his office, representing business financing and expansion.",
+        description: "Transform your business ambitions into growth opportunities. Explore secured and unsecured business loans for working capital, business expansion and operational requirements through our trusted lending network.",
+        icon: "business",
+        href: "/business-loans"
+    },
+    {
+        key: "personal",
+        navLabel: "Personal Loans",
+        productName: "Personal Loans",
+       imageAlt: "Woman sitting with a laptop at home, illustrating personal financial planning and lifestyle aspirations.",
+        description: "Embrace life's important moments with financial confidence. Discover personalized loan options for weddings, medical expenses, travel and other personal needs, supported by expert financial guidance.",
+        icon: "personal",
+        href: "/personal-loans"
+    },
+    {
+        key: "professional",
+        navLabel: "Professional Loans",
+        productName: "Professional Loans",
+       imageAlt: "Doctor with a laptop in a modern office, representing professional loans for medical practice growth.",
+        description: "Empower your professional ambitions with specialized financing solutions for doctors, chartered accountants and other eligible professionals, supporting practice expansion, infrastructure and professional growth.",
+        icon: "professional",
+        href: "/professional-loans"
+    },
+    {
+        key: "mortgage",
+        navLabel: "Mortgage Loans",
+        productName: "Mortgage Loans",
+       imageAlt: "Couple discussing property-backed financing with a financial consultant beside a residential property model.",
+        description: "Unlock the financial potential of your property. Explore loan against property solutions in Hyderabad to meet business and personal funding requirements through residential or commercial property-backed financing.",
+        icon: "mortgage",
+        href: "/mortgage-loans"
+    },
+    {
+        key: "vehicle",
+        navLabel: "Car Loans",
+        productName: "Car Loans",
+       imageAlt: "Family receiving car keys from a dealership representative, illustrating car loan and vehicle financing.",
+        description: "Drive towards your aspirations with confidence. Discover financing options for new and pre-owned cars, with personalized guidance to help you explore suitable loan terms and repayment options.",
+        icon: "vehicle",
+        href: "/car-loans"
+    },
+    {
+        key: "commercial-vehicle",
+        navLabel: "Commercial Vehicle Loans",
+        productName: "Commercial Vehicle Loans",
+       imageAlt: "Customer discussing commercial vehicle financing with an advisor beside trucks and goods carriers.",
+        description: "Keep your business moving towards greater opportunities. Explore commercial vehicle loans for trucks, goods carriers and business transportation, supporting fleet expansion and operational growth.",
+        icon: "truck",
+        href: "/commercial-vehicle-loans"
+    },
+    {
+        key: "cc-bg",
+        navLabel: "CC & BG's",
+        productName: "CC & BG's",
+       imageAlt: "Financial consultant discussing banking facilities with customers, with bank guarantee documents on the desk.",
+        description: "Strengthen your business liquidity and financial credibility with cash credit facilities and bank guarantee solutions designed to support working capital requirements, contractual obligations and business commitments.",
+        icon: "shield",
+        href: "/cc-bg-loans"
+    },
+    {
+        key: "education",
+        navLabel: "Education Loans",
+        productName: "Education Loans",
+       imageAlt: "Student holding books and a laptop on a university campus, representing education loans for higher studies.",
+        description: "Invest in knowledge, ambition and a brighter future. Explore education loan solutions for higher studies in India and abroad, supporting tuition fees, living expenses and academic aspirations.",
+        icon: "education",
+        href: "/education-loans"
+    },
+    {
+        key: "equipment",
+        navLabel: "Equipment Loans",
+        productName: "Equipment Loans",
+       imageAlt: "Customers discussing machinery and equipment financing with an advisor beside construction equipment.",
+        description: "Equip your business for its next stage of growth. Explore machinery loans and equipment financing for manufacturing, healthcare and commercial operations, supporting modernization, productivity and business expansion.",
+        icon: "equipment",
+        href: "/equipment-loans"
+    }
+],
     // Supporting strip content — drawn only from the existing "Why Choose Us"
     // features already on the site (see CONFIG.features below).
     loanStripItems: [
@@ -291,35 +300,53 @@ const CONFIG = {
         }
     ],
     
-    // FAQ
-    faq: [
-        {
-            question: "What financial solutions does S V Financial Services offer?",
-            answer: "We offer a wide range of loan solutions including Education Loans, Personal Loans, Home Loans, Business Loans, Car Loans, and more through our network of 36+ banking partners."
-        },
-        {
-            question: "Who can apply for your loan solutions?",
-            answer: "We serve both salaried individuals and self-employed professionals. Our eligibility checker can help you understand your indicative loan eligibility based on your income or annual turnover."
-        },
-        {
-            question: "How does the eligibility checker work?",
-            answer: "The eligibility checker is a quick assessment tool that provides an indicative loan amount based on your employment type and income. It's not a final approval but helps you understand your potential eligibility."
-        },
-        {
-            question: "What documents may be required?",
-            answer: "Document requirements vary based on the loan type and lender. Typically, you'll need identity proof, income documents, bank statements, and other basic verification documents. Our team will guide you through the specific requirements."
-        },
-        {
-            question: "Does checking eligibility guarantee loan approval?",
-            answer: "No. The eligibility checker provides an indicative assessment. Final eligibility, loan amount, interest rate, and approval are subject to lender assessment and applicable criteria."
-        },
-        {
-            question: "How can I contact the S V Financial Services team?",
-            answer: "You can contact us via phone, email, or WhatsApp. Use the contact information in the footer or click 'Talk to Our Team' to connect with our advisors."
-        }
-    ]
-};
-
+  // FAQ - SEO Optimized
+faq: [
+    {
+        question: "What financial solutions does S V Financial Services offer?",
+        answer: "S V Financial Services provides personalized loan guidance for business loans, home loans, personal loans, professional loans, mortgage loans, car loans, commercial vehicle loans, education loans, equipment loans, cash credit facilities and bank guarantees through our network of 36+ banking and lending partners."
+    },
+    {
+        question: "Where can I find loan consultants in Hyderabad?",
+        answer: "S V Financial Services is located at Aditya Enclave, Ameerpet, Hyderabad. Established in 2017, we assist individuals, professionals and businesses in exploring suitable financing solutions through our network of banks and NBFCs."
+    },
+    {
+        question: "Who can apply for a loan through S V Financial Services?",
+        answer: "Salaried individuals, self-employed professionals and business owners can explore our loan solutions. Eligibility depends on income, business turnover, credit profile, repayment capacity and the applicable lending criteria."
+    },
+    {
+        question: "Can I apply for a business loan without collateral?",
+        answer: "Eligible business owners may explore unsecured business loans without pledging collateral. Availability, loan amount and repayment terms depend on business performance, financial documents, credit history and lender assessment."
+    },
+    {
+        question: "How can I find a suitable home loan in Hyderabad?",
+        answer: "Our team helps you explore home loan options through multiple banking and lending partners based on your income, property requirements, financial profile and repayment preferences."
+    },
+    {
+        question: "How does the loan eligibility checker work?",
+        answer: "Our online loan eligibility checker provides an indicative assessment based on your employment type, monthly income or annual business turnover. It helps you understand potential financing options before proceeding with a formal loan application."
+    },
+    {
+        question: "What documents are required to apply for a loan?",
+        answer: "Loan documentation generally includes identity proof, address proof, PAN card, income documents and bank statements. Business or property-related documents may also be required depending on the loan category and lender requirements."
+    },
+    {
+        question: "How can I calculate my monthly loan EMI?",
+        answer: "Use our online EMI calculator to estimate your monthly instalments, total interest and overall repayment amount based on your preferred loan amount, interest rate and repayment tenure."
+    },
+    {
+        question: "Does checking loan eligibility guarantee approval?",
+        answer: "No. Our eligibility checker provides an indicative assessment only. Final loan approval, interest rates, loan amounts and repayment terms are determined by the respective bank or NBFC based on its lending policies."
+    },
+    {
+        question: "Is S V Financial Services a bank or a direct lender?",
+        answer: "S V Financial Services is a financial services and loan consultancy firm that connects customers with banking and lending partners. Loan assessment, approval and disbursement are handled by the respective lenders."
+    },
+    {
+        question: "How can I contact S V Financial Services in Hyderabad?",
+        answer: "You can connect with our financial advisory team by calling or messaging us on WhatsApp at +91 9133257272. You can also visit our office at 214/B, Nilgiri Block, Aditya Enclave, Ameerpet, Hyderabad - 500016."
+    }
+]
 // ================================================================
 // NAVIGATION HANDLING
 // ================================================================
@@ -526,7 +553,7 @@ function displayLoanContent(key) {
             preloadImg.onload = () => {
                 // Change the image
                 imageElement.src = newImageSrc;
-                imageElement.alt = item.productName;
+                imageElement.alt = item. || item.productName;
                 
                 // Fade in
                 setTimeout(() => {
