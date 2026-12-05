@@ -155,7 +155,7 @@
                 <button class="btn-primary" id="applyBtnHeader">Apply Now</button>
             </div>
             
-            <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -348,20 +348,20 @@
                     <div class="calculator-inputs">
                         <div class="input-group">
                             <label for="loanAmount">Loan Amount (₹)</label>
-                            <input type="range" id="loanAmountSlider" min="100000" max="10000000" step="100000" value="500000">
-                            <input type="number" id="loanAmountInput" min="100000" value="500000">
+                            <input type="range" id="loanAmountSlider" min="100000" max="10000000" step="100000" value="500000" aria-label="Adjust loan amount in rupees">
+                            <input type="number" id="loanAmountInput" min="100000" value="500000" aria-label="Enter loan amount in rupees">
                         </div>
                         
                         <div class="input-group">
                             <label for="interestRate">Interest Rate (% p.a.)</label>
-                            <input type="range" id="interestRateSlider" min="4" max="15" step="0.1" value="9">
-                            <input type="number" id="interestRateInput" min="4" max="15" step="0.1" value="9">
+                            <input type="range" id="interestRateSlider" min="4" max="15" step="0.1" value="9" aria-label="Adjust annual interest rate in percent">
+                            <input type="number" id="interestRateInput" min="4" max="15" step="0.1" value="9" aria-label="Enter annual interest rate in percent">
                         </div>
                         
                         <div class="input-group">
                             <label for="loanTenure">Loan Tenure (Months)</label>
-                            <input type="range" id="loanTenureSlider" min="12" max="360" step="1" value="60">
-                            <input type="number" id="loanTenureInput" min="12" value="60">
+                            <input type="range" id="loanTenureSlider" min="12" max="360" step="1" value="60" aria-label="Adjust loan tenure in months">
+                            <input type="number" id="loanTenureInput" min="12" value="60" aria-label="Enter loan tenure in months">
                         </div>
                     </div>
                     
