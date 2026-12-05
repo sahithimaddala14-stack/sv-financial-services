@@ -347,6 +347,8 @@ faq: [
         answer: "You can connect with our financial advisory team by calling or messaging us on WhatsApp at +91 9133257272. You can also visit our office at 214/B, Nilgiri Block, Aditya Enclave, Ameerpet, Hyderabad - 500016."
     }
 ]
+};
+
 // ================================================================
 // NAVIGATION HANDLING
 // ================================================================
@@ -553,7 +555,7 @@ function displayLoanContent(key) {
             preloadImg.onload = () => {
                 // Change the image
                 imageElement.src = newImageSrc;
-                imageElement.alt = item. || item.productName;
+                imageElement.alt = item.imageAlt || item.productName;
                 
                 // Fade in
                 setTimeout(() => {
