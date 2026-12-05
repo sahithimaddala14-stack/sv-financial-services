@@ -1,0 +1,5 @@
+/assets/mobile/mobile-hero-video.mp4
+  Cache-Control: public, max-age=2592000
+
+/assets/hero-video.mp4
+  Cache-Control: public, max-age=2592000
