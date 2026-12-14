@@ -876,8 +876,11 @@ function renderEligibilityResult(container) {
                 </div>
                 
                 <div class="checkbox-group">
-                    <input type="checkbox" id="whatsappPreference" checked>
-                    <label for="whatsappPreference">Yes, contact me on WhatsApp</label>
+                  <input type="checkbox" id="whatsappPreference" required>
+                   <label for="whatsappPreference">
+    I agree to share my details and be contacted on WhatsApp regarding my loan enquiry.
+    <a href="/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+</label>
                 </div>
                 
                 <button type="submit" class="whatsapp-button">TALK TO US ON WHATSAPP</button>
@@ -895,6 +898,10 @@ function handleWhatsAppSubmit(e) {
     const name = document.getElementById('leadName').value.trim();
     const phone = document.getElementById('leadPhone').value.trim();
     const whatsappPreference = document.getElementById('whatsappPreference').checked;
+   if (!whatsappPreference) {
+    alert('Please provide your consent to proceed with the WhatsApp enquiry.');
+    return;
+}
     
     // Validate
     if (!name || name.length < 2) {
@@ -921,7 +928,7 @@ function handleWhatsAppSubmit(e) {
     const whatsappURL = `https://wa.me/91${whatsappNumber}?text=${encodedMessage}`;
     
     // Open in new tab
-    window.open(whatsappURL, '_blank');
+    window.open(whatsappURL, '_blank', 'noopener,noreferrer');
 }
 
 // ================================================================
