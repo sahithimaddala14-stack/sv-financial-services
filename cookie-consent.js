@@ -107,9 +107,6 @@
     });
 }
     
-            }
-        );
-
         const savedConsent = getConsent();
 
         if (
