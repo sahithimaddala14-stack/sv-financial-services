@@ -40,10 +40,9 @@
                 <h2>Your Privacy Matters</h2>
 
                 <p>
-                    We use essential technologies to support
-                    website functionality and optional analytics
-                    cookies to understand website usage and
-                    improve your experience.
+                   <p>
+    Help us enhance your digital experience with optional analytics cookies.
+</p>
                 </p>
 
                 <a href="/privacy-policy"
