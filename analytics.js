@@ -51,25 +51,37 @@
         document.head.appendChild(script);
     }
 
-    function disableAnalytics() {
-        window[DISABLE_KEY] = true;
+function disableAnalytics() {
+    window[DISABLE_KEY] = true;
 
-        document.cookie.split(";").forEach(function (cookie) {
-            const name = cookie.split("=")[0].trim();
+    const hostname = window.location.hostname;
+    const parts = hostname.split(".");
+    const domains = [];
 
-            if (name === "_ga" || name.startsWith("_ga_")) {
-                document.cookie =
-                    name + "=; Max-Age=0; path=/; SameSite=Lax";
+    for (let i = 0; i < parts.length - 1; i++) {
+        domains.push(parts.slice(i).join("."));
+    }
+
+    document.cookie.split(";").forEach(function (cookie) {
+        const name = cookie.split("=")[0].trim();
+
+        if (name === "_ga" || name.startsWith("_ga_")) {
+
+            document.cookie =
+                name + "=; Max-Age=0; path=/; SameSite=Lax; Secure";
+
+            domains.forEach(function (domain) {
                 document.cookie =
                     name + "=; Max-Age=0; path=/; domain=" +
-                    window.location.hostname + "; SameSite=Lax";
-            }
-        });
-
-        if (analyticsLoaded) {
-            window.location.reload();
+                    domain + "; SameSite=Lax; Secure";
+            });
         }
+    });
+
+    if (analyticsLoaded) {
+        window.location.reload();
     }
+}
 
     window.addEventListener("svConsentChanged", function (event) {
         if (event.detail.analytics && hasConsent()) {
