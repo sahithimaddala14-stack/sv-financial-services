@@ -71,23 +71,13 @@
 
         document.body.appendChild(banner);
 
-        const preferencesButton =
-            document.createElement("button");
-
-        preferencesButton.type = "button";
-        preferencesButton.id = "sv-cookie-preferences";
-        preferencesButton.className = "sv-cookie-preferences";
-        preferencesButton.textContent = "Cookie Preferences";
-        preferencesButton.hidden = true;
-
-        document.body.appendChild(preferencesButton);
+        const preferencesButton = document.getElementById("sv-cookie-preferences");
 
         function updateConsent(value) {
 
             saveConsent(value);
 
             banner.hidden = true;
-            preferencesButton.hidden = false;
 
             window.dispatchEvent(
                 new CustomEvent("svConsentChanged", {
@@ -114,7 +104,7 @@
             "click",
             function () {
                 banner.hidden = false;
-                preferencesButton.hidden = true;
+    
             }
         );
 
@@ -125,7 +115,7 @@
             savedConsent === "rejected"
         ) {
             banner.hidden = true;
-            preferencesButton.hidden = false;
+          
         } else {
             banner.hidden = false;
         }
