@@ -879,11 +879,11 @@ function renderEligibilityResult(container) {
                   <input type="checkbox" id="whatsappPreference" required>
                    <label for="whatsappPreference">
     I agree to share my details and be contacted on WhatsApp regarding my loan enquiry.
-    <a href="/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+   <a href="/privacy-policy" target="_blank" rel="noopener noreferrer" style="color: #C9A86A; font-weight: 500; text-decoration: underline;">Privacy Policy</a>
 </label>
                 </div>
                 
-                <button type="submit" class="whatsapp-button">TALK TO US ON WHATSAPP</button>
+                <button type="submit" class="whatsapp-button">CONNECT WITH AN EXPERT</button>
             </form>
         </div>
     `;
