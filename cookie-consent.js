@@ -100,10 +100,12 @@
                 updateConsent("rejected");
             });
 
-        preferencesButton.addEventListener(
-            "click",
-            function () {
-                banner.hidden = false;
+        if (preferencesButton) {
+    preferencesButton.addEventListener("click", function (event) {
+        event.preventDefault();
+        banner.hidden = false;
+    });
+}
     
             }
         );
