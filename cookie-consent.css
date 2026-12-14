@@ -1,0 +1,147 @@
+
+/* S V Financial Services - Cookie Consent */
+
+#sv-cookie-banner[hidden],
+#sv-cookie-preferences[hidden] {
+    display: none !important;
+}
+
+.sv-cookie-banner {
+    position: fixed;
+    bottom: 24px;
+    left: 24px;
+    width: calc(100% - 48px);
+    max-width: 440px;
+    z-index: 99999;
+    background: #0F1B3C;
+    color: #FFFFFF;
+    border: 1px solid rgba(201, 168, 106, 0.65);
+    border-radius: 16px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+    font-family: inherit;
+    box-sizing: border-box;
+    animation: svCookieFadeIn 0.4s ease;
+}
+
+.sv-cookie-content {
+    padding: 24px;
+}
+
+.sv-cookie-content h2 {
+    color: #C9A86A;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.3;
+    margin: 0 0 12px;
+}
+
+.sv-cookie-content p {
+    color: #E5E7EB;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0 0 12px;
+}
+
+.sv-cookie-policy {
+    display: inline-block;
+    color: #C9A86A;
+    font-size: 13px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.sv-cookie-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.sv-cookie-actions button {
+    flex: 1;
+    padding: 12px 10px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.sv-cookie-reject,
+.sv-cookie-accept {
+    background: #C9A86A;
+    color: #0F1B3C;
+    border: 1px solid #C9A86A;
+}
+
+.sv-cookie-reject:hover,
+.sv-cookie-accept:hover {
+    background: #DFC18A;
+}
+
+.sv-cookie-preferences {
+    position: fixed;
+    bottom: 16px;
+    left: 16px;
+    z-index: 99998;
+    background: #0F1B3C;
+    color: #C9A86A;
+    border: 1px solid #C9A86A;
+    border-radius: 20px;
+    padding: 8px 14px;
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.sv-cookie-banner button:focus-visible,
+.sv-cookie-banner a:focus-visible,
+.sv-cookie-preferences:focus-visible {
+    outline: 3px solid #FFFFFF;
+    outline-offset: 3px;
+}
+
+@keyframes svCookieFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .sv-cookie-banner {
+        bottom: 12px;
+        left: 12px;
+        width: calc(100% - 24px);
+        max-width: 440px;
+    }
+
+    .sv-cookie-content {
+        padding: 20px;
+    }
+
+    .sv-cookie-content h2 {
+        font-size: 20px;
+    }
+
+    .sv-cookie-actions button {
+        font-size: 12px;
+        min-height: 44px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sv-cookie-banner {
+        animation: none;
+    }
+
+    .sv-cookie-actions button {
+        transition: none;
+    }
+}
